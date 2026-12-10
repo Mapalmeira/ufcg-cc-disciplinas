@@ -1,6 +1,25 @@
 {
   "actions": [
     {
+      "type": "apply",
+      "structure": {
+        "courses": {
+          "1411385": {
+            "syllabus": "Fundamentos de aprendizagem de máquina. Tipos de aprendizagem: supervisionada, não supervisionada e por reforço. Modelos de classificação e regressão. Métodos de combinação de modelos (ensembles). Introdução a redes neurais artificiais. Avaliação e validação de modelos. Sobreajuste (overfitting), subajuste (underfitting) e regularização. Seleção e extração de atributos. Agrupamento e redução de dimensionalidade. Mineração de dados. Introdução à aprendizagem por reforço. Implementação prática com linguagem de programação e bibliotecas modernas e amplamente utilizadas."
+          },
+          "1411386": {
+            "syllabus": "Introdução à Aprendizagem Profunda. Redes Neurais Artificiais. Regularização. Otimização para Treinamento de Modelos. Redes Convolucionais. Redes Recorrentes. Autocodificadores. Aprendizagem de Representação. Redes Residuais. Redes Generativas Adversariais. Arquitetura Transformer. Modelos de Difusão. Aplicações."
+          },
+          "1411387": {
+            "syllabus": "Fundamentos, arquiteturas, técnicas de treinamento e tendências emergentes dos Grandes Modelos de Linguagem (LLMs); arquitetura de LLMs; tokenização, mecanismos de atenção, estratégias de geração de texto, pré- e pós-treinamento, fine-tuning supervisionado, alinhamento por preferência, avaliação, quantização, tendências como modelos multimodais e interpretabilidade e questões práticas de implementação como engenharia de prompts, RAG, chamadas de ferramentas e agentes."
+          },
+          "1411388": {
+            "syllabus": "Conceitos fundamentais das Tecnologias de Registro Distribuído (TRD), i.e., blockchain e tecnologias correlatas. Estrutura de blocos e sua encadeação. Funcionamento dos nós (nodes). Mecanismos de consenso (e.g., Proof of Work e Proof of Stake). Contratos inteligentes (smart contracts). Criptografia e segurança das transações. Problemas de falha bizantina e confiabilidade de redes descentralizadas. Privacidade e técnicas de anonimização em TRD. Técnicas de armazenamento e processamento de dados em TRD. Projeto e implementação de Aplicações Descentralizadas (DApps). Linguagens de programação para DApps (e.g., Solidity)."
+          }
+        }
+      }
+    },
+    {
       "type": "ppc_json",
       "url": "https://raw.githubusercontent.com/daltonserey/ppc-2023-em-dados/refs/heads/master/dados/disciplinas.json"
     },
