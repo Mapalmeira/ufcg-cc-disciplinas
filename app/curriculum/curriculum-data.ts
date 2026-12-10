@@ -29,11 +29,11 @@ function mergeRecord<T extends object>(current: T | undefined, incoming: T): T {
  * deduplicated, and ordered with values from the newest load first.
  */
 export function applyStructure(target: CurriculumData, patch: CurriculumData) {
-  for (const [key, course] of Object.entries(patch.courses)) {
+  for (const [key, course] of Object.entries(patch.courses ?? {})) {
     target.courses[key] = mergeRecord(target.courses[key], course);
   }
 
-  for (const [key, section] of Object.entries(patch.sections)) {
+  for (const [key, section] of Object.entries(patch.sections ?? {})) {
     target.sections[key] = mergeRecord(target.sections[key], section);
   }
 

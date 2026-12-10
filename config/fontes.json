@@ -16,7 +16,8 @@
           "1411388": {
             "syllabus": "Conceitos fundamentais das Tecnologias de Registro Distribuído (TRD), i.e., blockchain e tecnologias correlatas. Estrutura de blocos e sua encadeação. Funcionamento dos nós (nodes). Mecanismos de consenso (e.g., Proof of Work e Proof of Stake). Contratos inteligentes (smart contracts). Criptografia e segurança das transações. Problemas de falha bizantina e confiabilidade de redes descentralizadas. Privacidade e técnicas de anonimização em TRD. Técnicas de armazenamento e processamento de dados em TRD. Projeto e implementação de Aplicações Descentralizadas (DApps). Linguagens de programação para DApps (e.g., Solidity)."
           }
-        }
+        },
+        "sections": {}
       }
     },
     {
